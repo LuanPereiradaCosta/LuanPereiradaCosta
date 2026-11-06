@@ -2,6 +2,10 @@
 
 **Desenvolvimento de Software | Automação**
 
+🌐 **[Meu portfólio — luanpereiradev.com.br](https://luanpereiradev.com.br/)**
+
+Projetos, experiência e minha trajetória em desenvolvimento de software e automação.
+
 Sou estudante de **Análise e Desenvolvimento de Sistemas na Estácio de Sá**, no 2º semestre, com conclusão prevista para julho de 2028. Ingressei por transferência após concluir o 1º semestre na Faculdade Municipal de Palhoça (FMP).
 
 Na **Atlas Contabilidade Digital**, meu cargo oficial é **Operador Auxiliar de Teleprocessamentos**. Desenvolvo automações em Python e soluções internas para rotinas administrativas e contábeis, além de atuar com suporte de TI. Também desenvolvi o site institucional da empresa, atualmente em produção.
